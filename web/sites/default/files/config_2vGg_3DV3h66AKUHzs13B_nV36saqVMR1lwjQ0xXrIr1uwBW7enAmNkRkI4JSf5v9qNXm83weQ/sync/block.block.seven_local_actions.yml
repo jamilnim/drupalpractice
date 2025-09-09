@@ -1,0 +1,20 @@
+uuid: be184e9c-d05b-4b71-9439-6c70cd84ca6d
+langcode: en
+status: true
+dependencies:
+  theme:
+    - seven
+_core:
+  default_config_hash: '-3ds_bsF8MtsGFkmK34qvO-5ah5hZ-H4hgfXcmYc7ZQ'
+id: seven_local_actions
+theme: seven
+region: content
+weight: -1
+provider: null
+plugin: local_actions_block
+settings:
+  id: local_actions_block
+  label: 'Primary admin actions'
+  label_display: '0'
+  provider: core
+visibility: {  }

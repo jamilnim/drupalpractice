@@ -1,0 +1,36 @@
+<?php
+
+use Drupal
+
+/**
+*Implements Hook_form_alter()-
+*/
+
+function first_module_form_alter(&$form,\Drupal\core\formStateInterface $form_state,$form_id){
+if($form_id='user-login-form){
+    $form['#title]=t('Login with your info');
+    $form['name']['#attributes']['placeholder]=t('enter your username');
+}
+}
+
+/**
+*Implements hook_preprocess_page().
+*/
+
+function first_module_preprocess_page(&$variable){
+    $variables['first_module_variable']='my fist D10 Module';
+}
+
+
+/**
+*Implements hook_help() 
+*/
+
+
+function first_module_help($route_name,RouteMatchInterface $route_match)
+{
+swithc($route_name){ Replace this "switch" statement with "if" statements to increase readablity
+     
+}
+
+}

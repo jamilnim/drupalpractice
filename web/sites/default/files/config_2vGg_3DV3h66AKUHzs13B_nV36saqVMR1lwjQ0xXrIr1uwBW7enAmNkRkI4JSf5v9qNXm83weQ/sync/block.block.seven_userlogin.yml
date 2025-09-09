@@ -1,0 +1,22 @@
+uuid: 398e21e4-4547-485e-b8ca-5e8ac64629b2
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+  theme:
+    - seven
+_core:
+  default_config_hash: 1YVkkEbkys4VrF9kMSGCC0r4vhdMsVq5lW-4rmRIH6Y
+id: seven_userlogin
+theme: seven
+region: header
+weight: 0
+provider: null
+plugin: user_login_block
+settings:
+  id: user_login_block
+  label: 'User login'
+  label_display: visible
+  provider: user
+visibility: {  }

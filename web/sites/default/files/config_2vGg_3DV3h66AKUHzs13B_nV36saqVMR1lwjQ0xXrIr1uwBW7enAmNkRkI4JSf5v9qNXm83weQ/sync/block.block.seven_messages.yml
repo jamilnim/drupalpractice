@@ -1,0 +1,22 @@
+uuid: 94773379-4df3-4fb6-9c55-d3ead3058df7
+langcode: en
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - seven
+_core:
+  default_config_hash: ICnNxKUpMk3fYY_5XXGbpdy-iEWamDbGYFxM1aOOOVo
+id: seven_messages
+theme: seven
+region: help
+weight: 0
+provider: null
+plugin: system_messages_block
+settings:
+  id: system_messages_block
+  label: 'Status messages'
+  label_display: '0'
+  provider: system
+visibility: {  }

@@ -1,0 +1,18 @@
+uuid: 55945f8f-d7e4-4170-a1fd-3e1fe68b6c16
+langcode: en
+status: true
+dependencies:
+  theme:
+    - seven
+id: seven_pagetitle
+theme: seven
+region: header
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

@@ -1,0 +1,23 @@
+uuid: 41b498cc-a9ec-4e73-91a4-71001a5a30a5
+langcode: en
+status: true
+dependencies:
+  module:
+    - search
+  theme:
+    - zeropoint
+_core:
+  default_config_hash: _7HA0XRMHcw_l-BvpqBhJ-4kTXjcH7uLaEe0C0LTYr8
+id: zeropoint_search
+theme: zeropoint
+region: topreg
+weight: 0
+provider: null
+plugin: search_form_block
+settings:
+  id: search_form_block
+  label: Search
+  label_display: '0'
+  provider: search
+  page_id: node_search
+visibility: {  }

@@ -1,0 +1,23 @@
+hellomyname.content:
+  path: "/myname"
+  defaults:
+    _controller: '\Drupal\hellomyname\Controller\HelloNameController::content'
+    _title: "Hello Name"
+  requirements:
+    _permission: "access content"
+
+hellomyname.greeting:
+  path: "/hello-name-greeting/{name}"
+  defaults:
+    _controller: '\Drupal\hellomyname\Controller\HelloNameController::greeting'
+    _title: "personalized Greeting"
+  requirements:
+    _permission: "access content"
+
+hellomyname.form:
+  path: "/hello-name-form"
+  defaults:
+    _form: '\Drupal\hellomyname\Form\HelloNameForm'
+    _title: "Hello Name Form"
+  requirements:
+    _permission: "access content"

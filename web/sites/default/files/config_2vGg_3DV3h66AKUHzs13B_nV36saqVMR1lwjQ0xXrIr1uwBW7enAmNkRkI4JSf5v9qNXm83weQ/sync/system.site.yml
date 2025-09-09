@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
+langcode: en
+uuid: 3e7f840b-6bf4-417e-ab65-d5aa43c1784b
+name: Upcycle
+mail: admin@example.com
+slogan: 'It is not cheap it is upcycle'
+page:
+  403: ''
+  404: ''
+  front: /node
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: null

@@ -1,0 +1,18 @@
+uuid: dfed7c78-876c-4ed5-ae26-a49eb93fdaed
+langcode: en
+status: true
+dependencies:
+  theme:
+    - zeropoint
+id: zeropoint_pagetitle
+theme: zeropoint
+region: header
+weight: 0
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility: {  }

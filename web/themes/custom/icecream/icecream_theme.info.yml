@@ -1,0 +1,16 @@
+name: Iceceam theme
+type : theme
+description: just a simple icecream theme for learning
+base theme: olivero
+core_verstion_requirment: ^10||^11
+libraries:
+  - icecream_teheme/global
+
+regions:
+ header:  header
+ manu: menu
+ content:  content
+ sidebar:  sidebar
+ footer:  footer
+ 
+

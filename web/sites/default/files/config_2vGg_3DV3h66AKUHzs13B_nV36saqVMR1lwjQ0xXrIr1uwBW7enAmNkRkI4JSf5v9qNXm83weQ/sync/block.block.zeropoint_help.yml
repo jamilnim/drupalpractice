@@ -1,0 +1,22 @@
+uuid: 7b31f2ca-5629-4987-913a-f62613923d7d
+langcode: en
+status: true
+dependencies:
+  module:
+    - help
+  theme:
+    - zeropoint
+_core:
+  default_config_hash: 7eURKoS48EmL4awoYszkoDCF9FCZl6EEzi4cvRKAssU
+id: zeropoint_help
+theme: zeropoint
+region: help
+weight: -2
+provider: null
+plugin: help_block
+settings:
+  id: help_block
+  label: Help
+  label_display: '0'
+  provider: help
+visibility: {  }
